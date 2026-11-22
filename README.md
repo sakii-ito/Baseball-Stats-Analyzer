@@ -81,7 +81,7 @@
 > To grow my programming skills by improving this baseball application one small feature at a time.
 
 > **KR**  
-> 작은 기능부터 하나씩 구현하고 개선하면서 프로그래밍 실력을 키우는 것이 목표입니다. 꾸준히 배우고 기록하며, 나만의 야구 데이터 분석 프로젝트를 완성해 나가겠습니다. ♡
+> 작은 기능부터 하나씩 구현하고 개선하면서 프로그래밍 실력을 키우는 것이 목표입니다. 꾸준히 배우고 기록하며, 나만의 야구 데이터 분석 프로젝트를 완성해 나가겠습니다!!
 
 ---
 
